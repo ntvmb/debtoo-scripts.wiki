@@ -7,19 +7,6 @@ Any placeholder used to be replaced by the user will be marked in *italics*
 Debtoo should be able to run on any x86_64-compatible machine with a minimum of 512 MiB of RAM, though more memory is needed to boot the live the live system for installation, as well as compiling all needed source packages. A basic installation will use about 4 GiB of disk space. You will also need a working internet connection to install the needed packages retrieved from a remote repository.  
 For best performance, we recommend you have at least an Intel Core i3-2100 or faster, at least 2 GiB or RAM, and at least 32 GiB of free hard disk space.
 
-## Contents
-[Before You Install](#before-you-install)
-- [Acquire a Debtoo ISO image](#acquire-a-debtoo-iso-image)
-- [Prepare an installation medium](#prepare-an-installation-medium)
-    - [USB Flash Drive](#usb-flash-drive)
-- [Boot the live environment](#boot-the-live-environment)
-- [Verify the boot mode](#verify-the-boot-mode)
-- [Connect to the internet](#connect-to-the-internet)
-
-[Install](#install)
-- [Partition the disks](#partition-the-disks)
-- [Mount the file systems](#mount-the-file-systems)
-
 ## Before You Install
 ### Acquire a Debtoo ISO image
 Visit the Debtoo Linux [download](https://ntvmb.github.io/pub/debtoo/index.html) page to acquire an ISO image for installation.
