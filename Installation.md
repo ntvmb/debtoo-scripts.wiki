@@ -4,7 +4,7 @@ This is a guide for installing Debtoo using the live system booted from an insta
 
 Any placeholder used to be replaced by the user will be marked in *italics*
 
-Debtoo should be able to run on any x86_64-compatible machine with a minimum of 512 MiB of RAM, though more memory is needed to boot the live the live system for installation, as well as compiling all needed source packages. A basic installation will use about 4 GiB of disk space. You will also need a working internet connection to install the needed packages retrieved from a remote repository.  
+Debtoo should be able to run on any x86_64-compatible machine with a minimum of 512 MiB of RAM, though more memory is needed to boot the live the live system for installation, as well as compiling all needed source packages. A basic installation will use about 7 GiB of disk space. You will also need a working internet connection to install the needed packages retrieved from a remote repository.  
 For best performance, we recommend you have at least an Intel Core i3-2100 or faster, at least 2 GiB or RAM, and at least 32 GiB of free hard disk space.
 
 ## Before You Install
