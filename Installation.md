@@ -48,7 +48,7 @@ For reference, here's some example partition tables:
 UEFI with GPT:  
 ![EFI partition map](https://user-images.githubusercontent.com/61354864/212709147-d005e6ea-778a-4729-9217-caf87577e2ac.png)  
 Recommended partition sizes:
-* ESP: At least 100 MiB, no more than 512 MiB
+* ESP: At least 300 MiB, no more than 1 GiB
 * Swap: At least 512 MiB
 * Root partition: Remainder of the device
 
